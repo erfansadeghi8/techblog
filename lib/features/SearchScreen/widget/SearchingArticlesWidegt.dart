@@ -6,7 +6,7 @@ import 'package:techblog/core/router/app_routes.dart';
 import 'package:techblog/model/model.dart';
 
 class SearchingArticlesWidegt extends StatelessWidget {
-  // ignore: strict_top_level_inference
+  // ignore: prefer_typing_uninitialized_variables, strict_top_level_inference
   final articles;
   const SearchingArticlesWidegt({super.key, this.articles});
 

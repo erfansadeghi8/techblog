@@ -1,3 +1,5 @@
+// ignore_for_file: avoid_print
+
 import 'package:get/state_manager.dart';
 import 'package:techblog/core/network/Dio_cilent.dart';
 import 'package:techblog/model/model.dart';

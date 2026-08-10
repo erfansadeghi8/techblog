@@ -1,3 +1,5 @@
+// ignore_for_file: avoid_print
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:techblog/core/network/Dio_cilent.dart';
@@ -86,7 +88,6 @@ class Loginscreencontroller extends GetxController {
   }
 
   Future<void> postFormListLoginFun() async {
-    print("ok");
     try {
       // ignore: unused_local_variable
       final response = await DioCilent().postServer("/postLoginForm", {

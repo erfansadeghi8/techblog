@@ -1,4 +1,4 @@
-// ignore_for_file: unused_field, unused_element
+// ignore_for_file: avoid_print, unused_field, unused_element
 
 import 'dart:io';
 
@@ -169,6 +169,7 @@ class Padcastpagecontroller extends GetxController
     super.onClose();
   }
 
+  // ignore: strict_top_level_inference
   Future<void> deletePodcast(postId, userId) async {
     try {
       if (userId != storage.getUser()["id"]) {

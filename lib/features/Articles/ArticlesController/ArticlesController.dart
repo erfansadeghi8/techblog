@@ -1,3 +1,5 @@
+// ignore_for_file: avoid_print
+
 import 'package:flutter/material.dart';
 import 'package:techblog/core/Storage/storageService.dart';
 import 'package:techblog/core/network/Dio_cilent.dart';
@@ -55,9 +57,7 @@ class Articlescontroller extends GetxController {
         }
       }
     } catch (e) {
-      // ignore: avoid_print
       print("---------Error-----------");
-      // ignore: avoid_print
       print(e);
     }
   }
@@ -94,7 +94,6 @@ class Articlescontroller extends GetxController {
         });
 
         if (response.statusCode == 200) {
-          // ignore: avoid_print
           print("success is delete article");
           Get.back();
 

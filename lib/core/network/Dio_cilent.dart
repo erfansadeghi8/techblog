@@ -1,4 +1,4 @@
-// ignore_for_file: file_names
+// ignore_for_file: avoid_print, file_names
 
 import 'package:dio/dio.dart';
 import 'package:techblog/core/network/url.dart';
@@ -24,7 +24,6 @@ class DioCilent {
       final response = await _dio.get(url);
       return response;
     } catch (e) {
-      // ignore: avoid_print
       print("Error fetching users: $e");
 
       return Response(
